@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --primary: #f2500b;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-primary: var(--primary);
+  --font-sans: var(--font-sans);
+}
+
+@layer base {
+  body {
+    @apply text-slate-900 antialiased font-sans;
+
+    
+    background-image: linear-gradient(
+      135deg,
+      rgba(59, 130, 246, 0.05) 0%,
+       rgba(255, 255, 255, 1) 100%
+       
+    );
+
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+  }
+
+  h1 {
+    @apply text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight;
+  }
+
+  h2 {
+    @apply text-3xl sm:text-4xl font-black;
+  }
+  p {
+    @apply text-lg leading-relaxed text-slate-400;
+  }
+
+  a {
+    @apply underline-offset-4 cursor-pointer;
+  }
+
+  button {
+    @apply bg-primary hover:bg-primary/90 text-white px-5 py-2.5 rounded-lg font-bold transition-all shadow-lg shadow-primary/10 cursor-pointer;
+  }
+
+  .wrapper {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
